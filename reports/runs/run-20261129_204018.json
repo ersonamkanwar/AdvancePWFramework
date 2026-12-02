@@ -1,0 +1,6 @@
+{
+  "runId": "20261129_204018",
+  "tests": {
+    "chromium › login.spec.ts › POM with Login Page Simple › Login with valid credns": "failed"
+  }
+}
